@@ -3,7 +3,6 @@ from DobotEDU import *
 import threading
 import time
 
-# Allow DobotLab to locate the adapted pydobotlab package
 sys.path.insert(
     0,
     r"C:\Users\PC-Robot-2\Documents\DobotProject\pydobotlab-0.2.2.2"
